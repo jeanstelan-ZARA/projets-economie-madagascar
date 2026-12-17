@@ -1,5 +1,5 @@
-# projet-économie-madagascar
-## projet inflation
-## projet 2 chômage
-## projet 3 pib
-## projet 4 pib et inflation
+# PROJET-ECONOMIE-MADAGASCAR
+## Projet inflation
+## Projet 2 chômage
+## Projet 3 pib
+## Projet 4 pib et inflation
