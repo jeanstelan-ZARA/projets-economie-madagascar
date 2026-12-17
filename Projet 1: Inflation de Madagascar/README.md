@@ -1,4 +1,4 @@
-# Projet inflation Madagascar
+# Projet inflation
 
 ## Analyse de l'inflation à Madagascar (1960-2025)
 - moyenne par décennie 
