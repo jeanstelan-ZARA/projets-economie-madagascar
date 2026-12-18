@@ -1,10 +1,10 @@
-#Le classement des pays africains selon la variation du PIB/habitant de 1990 à 2025.
+# Le classement des pays africains selon la variation du PIB/habitant de 1990 à 2025.
 
-###Questions:
+### Questions:
 - Quels pays africains sont au premier rang en matière de variation du PIB/habitant?
 - Lesquels se retrouvent au dernier et où est la place de Madagascar?
 
-###Sources données:
+### Sources données:
 - Our World in Data, CC BY 4.0
 ## Conclusion:
 La Guinée équatoriale à + 1128 % de variation prend le premier rang et la RDC (Congo) à - 31.76 % 
@@ -14,6 +14,7 @@ Madagascar a reculé pendant que la majorité des pays africains progressaient (
 cela ne signifie pas qu'il a été dépassé par tous; il faut aussi voir la ligne de départ du PIB/habitant et non seulement le pourcentage.
 Cela veut dire qu'un pays avec un départ très bas peut avoir un pourcentage très élevé.
 # Tableau explicatif:
+
 | PAYS | PIB/habitant | Années | Variation en % |
 |Madagascar| 2723 ---> 1668.477 | 1990 ---> 2005| - 15.23 |
 | Mozambique | 547.6228 ---> 1450.9596 | 1990  ---> 2005| + 165 |
