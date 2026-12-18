@@ -5,7 +5,7 @@
 - Lesquels se retrouvent au dernier et où est la place de Madagascar?
 
 ### Sources données:
-- Our World in Data, CC BY 4.0
+- Our World in Data, CC BY 4.0/gdp-per-capita-worldbank.csv
 ## Conclusion:
 - La Guinée équatoriale à + 1128 % de variation prend le premier rang et la RDC (Congo) à - 31.76 % 
 se retrouve au dernier. 
