@@ -16,6 +16,7 @@ Cela veut dire qu'un pays avec un départ très bas peut avoir un pourcentage tr
 # Tableau explicatif:
 
 | PAYS | PIB/habitant | Années | Variation en % |
+|-----|-----|-----|-----|
 |Madagascar| 2723 ---> 1668.477 | 1990 ---> 2005| - 15.23 |
 | Mozambique | 547.6228 ---> 1450.9596 | 1990  ---> 2005| + 165 |
 
